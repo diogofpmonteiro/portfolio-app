@@ -34,8 +34,8 @@ const HeroSection = () => {
             </h1>
 
             <p className='text-xl md:text-2xl text-muted-foreground max-w-xl mx-auto'>
-              I&apos;m a <span className='text-foreground font-semibold'>Full Stack Developer</span>, inspired by
-              turning your ideas into reality.
+              I&apos;m a <span className='text-foreground font-semibold'>Front End Developer</span>, inspired by turning
+              your ideas into reality.
             </p>
           </div>
 
